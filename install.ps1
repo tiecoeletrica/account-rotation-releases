@@ -75,6 +75,8 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'não consegui abrir o zip do app' }
     @{ version = $v; installed_at = (Get-Date).ToUniversalTime().ToString('o') } | ConvertTo-Json | Set-Content (Join-Path $Base 'current.json') -Encoding ASCII
     $atual = $v
+    # conta a instalação: o GitHub soma os downloads deste arquivo, que só o instalador baixa (as atualizações baixam só o zip)
+    try { Invoke-WebRequest "$Releases/instalacao.txt" -UseBasicParsing -TimeoutSec 10 | Out-Null } catch { }
   }
 
   # 4. O lançador e os ícones, da versão instalada
