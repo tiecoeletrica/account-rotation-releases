@@ -1,0 +1,28 @@
+name: estatisticas
+
+# Todo dia, logo depois da meia-noite de Brasília, lê os downloads das Releases e atualiza o gráfico de uso do README.
+on:
+  schedule:
+    - cron: '10 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node estatisticas/atualizar.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: commit, se algo mudou
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md estatisticas
+          git diff --cached --quiet || (git commit -m 'chore: update usage stats' && git push)

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<style>
+  svg { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums }
+  .cartao { fill: #ffffff; stroke: #d1d9e0 } .titulo { fill: #1f2328 } .texto { fill: #1f2328 } .fraco { fill: #59636e }
+  .grade { stroke: #e6eaef } .base { stroke: #9aa4af } .vao { stroke: #ffffff }
+  .inst { fill: #1f8a3b } .atual { fill: #1f5fa8 } .antiga { fill: #c3c9d0 } .versao { fill: #1f5fa8 } .versao-velha { fill: #a8c0de }
+  .sobre-inst, .sobre-atual { fill: #ffffff } .sobre-antiga { fill: #1f2328 }
+  .selo { fill: #dcefe1 } .selo-texto { fill: #1a6e31 }
+  @media (prefers-color-scheme: dark) {
+    .cartao { fill: #0d1117; stroke: #3d444d } .titulo { fill: #f0f6fc } .texto { fill: #f0f6fc } .fraco { fill: #9198a1 }
+    .grade { stroke: #21262d } .base { stroke: #656c76 } .vao { stroke: #0d1117 }
+    .inst { fill: #3fb55e } .atual { fill: #5b8fd6 } .antiga { fill: #4a5059 } .versao { fill: #5b8fd6 } .versao-velha { fill: #2c4a70 }
+    .sobre-inst, .sobre-atual { fill: #0d1117 } .sobre-antiga { fill: #f0f6fc }
+    .selo { fill: #12341c } .selo-texto { fill: #6fd08a }
+  }
+</style>
+<title>Downloads por mês</title>
+<rect x="0.5" y="0.5" width="879" height="419" rx="12" class="cartao"/>
+<text x="28" y="44" font-size="18" font-weight="600" class="titulo">Downloads por mês</text>
+<text x="28" y="67" font-size="13" class="fraco">Cada instalação e cada atualização baixa o app uma vez. As barras somam os dois.</text>
+<rect x="28" y="94" width="12" height="12" rx="3" class="inst"/><text x="47" y="105" font-size="13" class="texto">Instalações</text><text x="122.21" y="105" font-size="13" font-weight="600" class="texto">0</text>
+<rect x="160.32" y="94" width="12" height="12" rx="3" class="atual"/><text x="179.32" y="105" font-size="13" class="texto">Atualizações</text><text x="260.64" y="105" font-size="13" font-weight="600" class="texto">0</text>
+<rect x="298.75" y="94" width="12" height="12" rx="3" class="antiga"/><text x="317.75" y="105" font-size="13" class="texto">Até a 1.9.7, sem separar</text><text x="472.39" y="105" font-size="13" font-weight="600" class="texto">123</text>
+<line x1="64" x2="852" y1="368" y2="368" class="base" stroke-width="1"/><text x="54" y="372" text-anchor="end" font-size="12" class="fraco">0</text>
+<line x1="64" x2="852" y1="323.6" y2="323.6" class="grade" stroke-width="1"/><text x="54" y="327.6" text-anchor="end" font-size="12" class="fraco">25</text>
+<line x1="64" x2="852" y1="279.2" y2="279.2" class="grade" stroke-width="1"/><text x="54" y="283.2" text-anchor="end" font-size="12" class="fraco">50</text>
+<line x1="64" x2="852" y1="234.8" y2="234.8" class="grade" stroke-width="1"/><text x="54" y="238.8" text-anchor="end" font-size="12" class="fraco">75</text>
+<line x1="64" x2="852" y1="190.39999999999998" y2="190.39999999999998" class="grade" stroke-width="1"/><text x="54" y="194.39999999999998" text-anchor="end" font-size="12" class="fraco">100</text>
+<line x1="64" x2="852" y1="146" y2="146" class="grade" stroke-width="1"/><text x="54" y="150" text-anchor="end" font-size="12" class="fraco">125</text>
+<path d="M225,368 V185.52 Q225,181.52 229,181.52 H293 Q297,181.52 297,185.52 V368 Z" class="antiga vao" stroke-width="0"><title>nov 2026: 105 (até a 1.9.7, sem separar)</title></path>
+<text x="261" y="172.52" text-anchor="middle" font-size="14" font-weight="600" class="texto">105</text><text x="261" y="392" text-anchor="middle" font-size="12" class="fraco">nov 2026</text>
+<path d="M619,368 V340.032 Q619,336.032 623,336.032 H687 Q691,336.032 691,340.032 V368 Z" class="antiga vao" stroke-width="0"><title>dez 2026: 18 (até a 1.9.7, sem separar)</title></path>
+<text x="655" y="327.032" text-anchor="middle" font-size="14" font-weight="600" class="texto">18</text><text x="655" y="392" text-anchor="middle" font-size="12" class="fraco">dez 2026</text>
+</svg>
