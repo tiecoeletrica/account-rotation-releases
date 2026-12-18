@@ -1,12 +1,17 @@
-# Account Rotation
+<p align="center"><img src="marca/banner.svg" alt="ClaudEco: rodízio das contas e dos assentos do Claude" width="880"></p>
 
-Rodízio das contas do Claude Code da Ecoelétrica. Este repositório só distribui o app: as versões ficam nas
-[Releases](https://github.com/tiecoeletrica/account-rotation-releases/releases), e os instaladores, aqui.
+<p align="center">
+  <a href="https://github.com/tiecoeletrica/account-rotation-releases/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/tiecoeletrica/account-rotation-releases?label=vers%C3%A3o&color=0B3E7B&style=flat-square"></a>
+  <img alt="Windows e macOS" src="https://img.shields.io/badge/Windows%20%7C%20macOS-0E8230?style=flat-square">
+</p>
+
+O ClaudEco reveza as contas do Claude da equipe da Ecoelétrica: quando uma chega no limite, o assento e o login passam para outra, no Claude Code, no Claude Desktop e no claude.ai do Chrome.
+
+Este repositório só distribui o app. O código fica no repositório privado, e as versões saem nas [Releases](https://github.com/tiecoeletrica/account-rotation-releases/releases).
 
 ## Instalar
 
-Uma vez só, sem precisar de administrador. O instalador baixa o Node e o app e, se faltar, instala o Google Chrome.
-No fim, cria o atalho "Account Rotation" e abre o app.
+Uma vez só, sem precisar de administrador. O instalador baixa o Node e o app e, se faltar, instala o Google Chrome. No fim, cria o atalho **ClaudEco** e abre o app.
 
 **Windows** (PowerShell):
 
@@ -20,8 +25,25 @@ irm https://raw.githubusercontent.com/tiecoeletrica/account-rotation-releases/ma
 curl -fsSL https://raw.githubusercontent.com/tiecoeletrica/account-rotation-releases/main/install.sh | bash
 ```
 
-Depois disso, é só abrir pelo atalho. O app se atualiza sozinho ao abrir, e fechar a janela fecha tudo.
-Rodar o instalador de novo conserta a instalação sem apagar nada.
+Depois disso, é só abrir pelo atalho. O app se atualiza sozinho ao abrir, e fechar a janela fecha tudo. Rodar o instalador de novo conserta a instalação sem apagar nada.
+
+## Desinstalar
+
+Pelo próprio app: **Desinstalar**, no rodapé. Sai o app, as contas e os logins que ele guardou. O login do Claude Code e do Claude Desktop continua, e a extensão sai à mão, em `chrome://extensions`.
+
+Sem abrir o app, o mesmo pelo terminal.
+
+**Windows** (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/tiecoeletrica/account-rotation-releases/main/uninstall.ps1 | iex
+```
+
+**Mac** (Terminal):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/tiecoeletrica/account-rotation-releases/main/uninstall.sh | bash
+```
 
 <!-- estatisticas:inicio -->
 ## Uso
