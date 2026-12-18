@@ -69,6 +69,8 @@ else
   tar -xf "$TMP/app.zip" -C "$BASE/versions/$V"
   printf '{ "version": "%s", "installed_at": "%s" }\n' "$V" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$BASE/current.json"
   ATUAL="$V"
+  # conta a instalação: o GitHub soma os downloads deste arquivo, que só o instalador baixa (as atualizações baixam só o zip)
+  curl -fsSL -m 10 "$RELEASES/instalacao.txt" -o /dev/null 2>/dev/null || true
 fi
 
 # 4. O lançador e os ícones, da versão instalada
