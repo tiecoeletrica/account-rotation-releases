@@ -57,7 +57,7 @@ curl -fsSL https://raw.githubusercontent.com/tiecoeletrica/account-rotation-rele
 
 | Mês | Instalações | Atualizações | Até a 1.9.7 | Total |
 | --- | ---: | ---: | ---: | ---: |
-| dez/26 | 0 | 0 | 18 | **18** |
+| dez/26 | 1 | 1 | 18 | **20** |
 | nov/26 | 0 | 0 | 105 | **105** |
 
 </details>
