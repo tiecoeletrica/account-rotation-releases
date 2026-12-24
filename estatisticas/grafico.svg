@@ -19,7 +19,7 @@
 <text x="28" y="44" font-size="18" font-weight="600" class="titulo">Downloads por mês</text>
 <text x="28" y="67" font-size="13" class="fraco">Cada instalação e cada atualização baixa o app uma vez. As barras somam os dois.</text>
 <rect x="28" y="94" width="12" height="12" rx="3" class="inst"/><text x="47" y="105" font-size="13" class="texto">Instalações</text><text x="122.21" y="105" font-size="13" font-weight="600" class="texto">2</text>
-<rect x="160.32" y="94" width="12" height="12" rx="3" class="atual"/><text x="179.32" y="105" font-size="13" class="texto">Atualizações</text><text x="260.64" y="105" font-size="13" font-weight="600" class="texto">3</text>
+<rect x="160.32" y="94" width="12" height="12" rx="3" class="atual"/><text x="179.32" y="105" font-size="13" class="texto">Atualizações</text><text x="260.64" y="105" font-size="13" font-weight="600" class="texto">4</text>
 <rect x="298.75" y="94" width="12" height="12" rx="3" class="antiga"/><text x="317.75" y="105" font-size="13" class="texto">Até a 1.9.7, sem separar</text><text x="472.39" y="105" font-size="13" font-weight="600" class="texto">123</text>
 <line x1="64" x2="852" y1="368" y2="368" class="base" stroke-width="1"/><text x="54" y="372" text-anchor="end" font-size="12" class="fraco">0</text>
 <line x1="64" x2="852" y1="323.6" y2="323.6" class="grade" stroke-width="1"/><text x="54" y="327.6" text-anchor="end" font-size="12" class="fraco">25</text>
@@ -30,7 +30,7 @@
 <path d="M225,368 V185.52 Q225,181.52 229,181.52 H293 Q297,181.52 297,185.52 V368 Z" class="antiga vao" stroke-width="0"><title>nov 2026: 105 (até a 1.9.7, sem separar)</title></path>
 <text x="261" y="172.52" text-anchor="middle" font-size="14" font-weight="600" class="texto">105</text><text x="261" y="392" text-anchor="middle" font-size="12" class="fraco">nov 2026</text>
 <path d="M619,368 V364.448 Q619,364.448 619,364.448 H691 Q691,364.448 691,364.448 V368 Z" class="inst vao" stroke-width="0"><title>dez 2026: 2 (instalações)</title></path><text x="699" y="370.224" font-size="12" class="fraco">2</text>
-<path d="M619,364.448 V359.12 Q619,359.12 619,359.12 H691 Q691,359.12 691,359.12 V364.448 Z" class="atual vao" stroke-width="2"><title>dez 2026: 3 (atualizações)</title></path><text x="699" y="365.784" font-size="12" class="fraco">3</text>
-<path d="M619,359.12 V331.152 Q619,327.152 623,327.152 H687 Q691,327.152 691,331.152 V359.12 Z" class="antiga vao" stroke-width="2"><title>dez 2026: 18 (até a 1.9.7, sem separar)</title></path><text x="655" y="347.63599999999997" text-anchor="middle" font-size="12" font-weight="600" class="sobre-antiga">18</text>
-<text x="655" y="318.152" text-anchor="middle" font-size="14" font-weight="600" class="texto">23</text><text x="655" y="392" text-anchor="middle" font-size="12" class="fraco">dez 2026</text>
+<path d="M619,364.448 V357.344 Q619,357.344 619,357.344 H691 Q691,357.344 691,357.344 V364.448 Z" class="atual vao" stroke-width="2"><title>dez 2026: 4 (atualizações)</title></path><text x="699" y="364.89599999999996" font-size="12" class="fraco">4</text>
+<path d="M619,357.344 V329.376 Q619,325.376 623,325.376 H687 Q691,325.376 691,329.376 V357.344 Z" class="antiga vao" stroke-width="2"><title>dez 2026: 18 (até a 1.9.7, sem separar)</title></path><text x="655" y="345.86" text-anchor="middle" font-size="12" font-weight="600" class="sobre-antiga">18</text>
+<text x="655" y="316.376" text-anchor="middle" font-size="14" font-weight="600" class="texto">24</text><text x="655" y="392" text-anchor="middle" font-size="12" class="fraco">dez 2026</text>
 </svg>

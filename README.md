@@ -57,11 +57,11 @@ curl -fsSL https://raw.githubusercontent.com/tiecoeletrica/account-rotation-rele
 
 | Mês | Instalações | Atualizações | Até a 1.9.7 | Total |
 | --- | ---: | ---: | ---: | ---: |
-| dez/26 | 2 | 3 | 18 | **23** |
+| dez/26 | 2 | 4 | 18 | **24** |
 | nov/26 | 0 | 0 | 105 | **105** |
 
 </details>
 
 Contado pelos downloads das Releases, então inclui testes e reinstalações. Cada instalação baixa o `instalacao.txt` e o zip, cada atualização baixa só o zip.
-Até a 1.9.7 não havia o contador, por isso instalações e atualizações aparecem juntas. Atualizado em 21/12/2026.
+Até a 1.9.7 não havia o contador, por isso instalações e atualizações aparecem juntas. Atualizado em 24/12/2026.
 <!-- estatisticas:fim -->
