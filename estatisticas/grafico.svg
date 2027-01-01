@@ -27,10 +27,11 @@
 <line x1="64" x2="852" y1="234.8" y2="234.8" class="grade" stroke-width="1"/><text x="54" y="238.8" text-anchor="end" font-size="12" class="fraco">75</text>
 <line x1="64" x2="852" y1="190.39999999999998" y2="190.39999999999998" class="grade" stroke-width="1"/><text x="54" y="194.39999999999998" text-anchor="end" font-size="12" class="fraco">100</text>
 <line x1="64" x2="852" y1="146" y2="146" class="grade" stroke-width="1"/><text x="54" y="150" text-anchor="end" font-size="12" class="fraco">125</text>
-<path d="M225,368 V185.52 Q225,181.52 229,181.52 H293 Q297,181.52 297,185.52 V368 Z" class="antiga vao" stroke-width="0"><title>nov 2026: 105 (até a 1.9.7, sem separar)</title></path>
-<text x="261" y="172.52" text-anchor="middle" font-size="14" font-weight="600" class="texto">105</text><text x="261" y="392" text-anchor="middle" font-size="12" class="fraco">nov 2026</text>
-<path d="M619,368 V360.896 Q619,360.896 619,360.896 H691 Q691,360.896 691,360.896 V368 Z" class="inst vao" stroke-width="0"><title>dez 2026: 4 (instalações)</title></path><text x="699" y="368.448" font-size="12" class="fraco">4</text>
-<path d="M619,360.896 V348.464 Q619,348.464 619,348.464 H691 Q691,348.464 691,348.464 V360.896 Z" class="atual vao" stroke-width="2"><title>dez 2026: 7 (atualizações)</title></path><text x="699" y="358.68" font-size="12" class="fraco">7</text>
-<path d="M619,348.464 V320.496 Q619,316.496 623,316.496 H687 Q691,316.496 691,320.496 V348.464 Z" class="antiga vao" stroke-width="2"><title>dez 2026: 18 (até a 1.9.7, sem separar)</title></path><text x="655" y="336.98" text-anchor="middle" font-size="12" font-weight="600" class="sobre-antiga">18</text>
-<text x="655" y="307.496" text-anchor="middle" font-size="14" font-weight="600" class="texto">29</text><text x="655" y="392" text-anchor="middle" font-size="12" class="fraco">dez 2026</text>
+<path d="M159.33333333333334,368 V185.52 Q159.33333333333334,181.52 163.33333333333334,181.52 H227.33333333333334 Q231.33333333333334,181.52 231.33333333333334,185.52 V368 Z" class="antiga vao" stroke-width="0"><title>nov 2026: 105 (até a 1.9.7, sem separar)</title></path>
+<text x="195.33333333333334" y="172.52" text-anchor="middle" font-size="14" font-weight="600" class="texto">105</text><text x="195.33333333333334" y="392" text-anchor="middle" font-size="12" class="fraco">nov 2026</text>
+<path d="M422,368 V360.896 Q422,360.896 422,360.896 H494 Q494,360.896 494,360.896 V368 Z" class="inst vao" stroke-width="0"><title>dez 2026: 4 (instalações)</title></path><text x="502" y="368.448" font-size="12" class="fraco">4</text>
+<path d="M422,360.896 V348.464 Q422,348.464 422,348.464 H494 Q494,348.464 494,348.464 V360.896 Z" class="atual vao" stroke-width="2"><title>dez 2026: 7 (atualizações)</title></path><text x="502" y="358.68" font-size="12" class="fraco">7</text>
+<path d="M422,348.464 V320.496 Q422,316.496 426,316.496 H490 Q494,316.496 494,320.496 V348.464 Z" class="antiga vao" stroke-width="2"><title>dez 2026: 18 (até a 1.9.7, sem separar)</title></path><text x="458" y="336.98" text-anchor="middle" font-size="12" font-weight="600" class="sobre-antiga">18</text>
+<text x="458" y="307.496" text-anchor="middle" font-size="14" font-weight="600" class="texto">29</text><text x="458" y="392" text-anchor="middle" font-size="12" class="fraco">dez 2026</text>
+<text x="720.6666666666667" y="392" text-anchor="middle" font-size="12" class="fraco">jan 2027</text>
 </svg>
